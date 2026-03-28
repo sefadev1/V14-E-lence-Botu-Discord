@@ -1,0 +1,29 @@
+{
+  "name": "eglence-botu",
+  "version": "1.0.0",
+  "description": "Discord icin kapsamli slash komutlu eglence botu",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js",
+    "deploy:global": "set GUILD_ID=&& node src/deploy-commands.js",
+    "clear:guild": "node src/clear-commands.js guild",
+    "clear:global": "node src/clear-commands.js global"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "eglence",
+    "slash-commands"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.7"
+  }
+}
