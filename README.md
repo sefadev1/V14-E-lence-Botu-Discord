@@ -1,5 +1,9 @@
 # Discord Eglence Botu
 
+![Node.js](https://img.shields.io/badge/Node.js-18+-green)
+![discord.js](https://img.shields.io/badge/discord.js-v14-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 Sadece eglence odakli komutlar icin hazirlanmis, `discord.js v14` tabanli modern bir Discord botu.
 
 Bu proje; slash komut sistemi, moduler klasor yapisi ve kolay genisletilebilir mimarisi ile sohbeti canlandiran bir eglence botu sunar.
